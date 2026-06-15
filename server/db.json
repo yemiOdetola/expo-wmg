@@ -1,0 +1,384 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Chidi Okeke",
+      "email": "user@wmg.com",
+      "phone": "+2348012345678",
+      "password": "password123",
+      "role": "user",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "credits": 12500,
+      "totalWeight": 85,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "u2",
+      "name": "Amaka Nwosu",
+      "email": "amaka@wmg.com",
+      "phone": "+2348087654321",
+      "password": "password123",
+      "role": "user",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "location": {
+        "lat": 6.4698,
+        "lng": 3.5852,
+        "address": "Lekki, Lagos"
+      },
+      "credits": 8750,
+      "totalWeight": 42,
+      "createdAt": "2024-01-05T00:00:00Z"
+    },
+    {
+      "id": "r1",
+      "name": "EcoRecycle Lagos",
+      "email": "recycler@wmg.com",
+      "phone": "+2348098765432",
+      "password": "password123",
+      "role": "recycler",
+      "company": "EcoRecycle Lagos Ltd",
+      "avatar": "https://api.dicebear.com/7.x/initials/png?seed=EL&backgroundColor=5341C4",
+      "location": {
+        "lat": 6.4281,
+        "lng": 3.4219,
+        "address": "Victoria Island, Lagos"
+      },
+      "category": ["paper", "plastic", "glass"],
+      "preference": ["Distance", "Quantity", "Price"],
+      "threshold": 100,
+      "distance": 10,
+      "rating": 4.3,
+      "totalCollected": 2340,
+      "credits": 0,
+      "pickupsCompleted": 47,
+      "createdAt": "2024-01-02T00:00:00Z"
+    },
+    {
+      "id": "r2",
+      "name": "GreenVerde Recyclers",
+      "email": "greenverde@wmg.com",
+      "phone": "+2348076543210",
+      "password": "password123",
+      "role": "recycler",
+      "company": "GreenVerde Recyclers",
+      "avatar": "https://api.dicebear.com/7.x/initials/png?seed=GV&backgroundColor=12B76A",
+      "location": {
+        "lat": 6.6018,
+        "lng": 3.3515,
+        "address": "Agege, Lagos"
+      },
+      "category": ["metal", "e-waste", "batteries"],
+      "preference": ["Quantity", "Distance"],
+      "threshold": 200,
+      "distance": 15,
+      "rating": 4.7,
+      "totalCollected": 4120,
+      "credits": 0,
+      "pickupsCompleted": 89,
+      "createdAt": "2024-01-03T00:00:00Z"
+    }
+  ],
+  "listings": [
+    {
+      "id": "l1",
+      "title": "Old Newspaper Bundles",
+      "description": "Large collection of old newspapers and magazines, neatly tied and ready for pickup. Clean, no food contamination.",
+      "instruction": "Please bring proper collection bags. Pickup between 9am–5pm weekdays.",
+      "weight": 15,
+      "price": 8000,
+      "category": "paper",
+      "status": "available",
+      "image": "local:paper",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "userId": "u1",
+      "userName": "Chidi Okeke",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-01T08:30:00Z"
+    },
+    {
+      "id": "l2",
+      "title": "Sorted PET Plastic Bottles",
+      "description": "Approximately 5kg of sorted and cleaned PET plastic bottles. Various colours included. All labels removed.",
+      "instruction": "Bottles are rinsed and sorted by type. Can be picked up anytime.",
+      "weight": 5,
+      "price": 3500,
+      "category": "plastic",
+      "status": "available",
+      "image": "local:plastic",
+      "location": {
+        "lat": 6.4698,
+        "lng": 3.5852,
+        "address": "Lekki, Lagos"
+      },
+      "userId": "u2",
+      "userName": "Amaka Nwosu",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-02T10:00:00Z"
+    },
+    {
+      "id": "l3",
+      "title": "Mixed Glass Bottles Collection",
+      "description": "Collection of wine and beverage glass bottles. Sorted by colour: clear, green and brown. Approximately 48 bottles.",
+      "instruction": "Handle with care. Protective gloves recommended for collection.",
+      "weight": 12,
+      "price": 5000,
+      "category": "glass",
+      "status": "accepted",
+      "image": "local:glass",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "userId": "u1",
+      "userName": "Chidi Okeke",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "recyclers": ["r1"],
+      "counterOffer": 4500,
+      "negotiationHistory": [
+        {
+          "id": "n1",
+          "offer": 5000,
+          "message": "Offering ₦5,000 for the glass collection",
+          "from": "user",
+          "timestamp": "2024-12-03T09:00:00Z"
+        },
+        {
+          "id": "n2",
+          "offer": 4500,
+          "message": "Counter offer: ₦4,500. We can pick up tomorrow morning.",
+          "from": "recycler",
+          "timestamp": "2024-12-03T10:30:00Z"
+        },
+        {
+          "id": "n3",
+          "offer": 4500,
+          "message": "Accepted! See you tomorrow.",
+          "from": "user",
+          "timestamp": "2024-12-03T11:00:00Z"
+        }
+      ],
+      "createdAt": "2024-12-03T08:00:00Z"
+    },
+    {
+      "id": "l4",
+      "title": "Old Clothes & Textiles Bundle",
+      "description": "Three large bags of old clothes, linens, and fabric scraps. Includes shirts, trousers, and bedsheets in various conditions.",
+      "instruction": "Clothes are clean and sorted. Heavy bags — bring assistance for loading.",
+      "weight": 20,
+      "price": 6000,
+      "category": "textile",
+      "status": "available",
+      "image": "local:generic",
+      "location": {
+        "lat": 6.4281,
+        "lng": 3.4219,
+        "address": "Victoria Island, Lagos"
+      },
+      "userId": "u2",
+      "userName": "Amaka Nwosu",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-04T07:00:00Z"
+    },
+    {
+      "id": "l5",
+      "title": "Broken Electronics Bundle",
+      "description": "Collection of broken phones, laptops, and small appliances. Data has been wiped from all devices. Valuable for parts extraction.",
+      "instruction": "All devices are non-functional. Great source of precious metals.",
+      "weight": 8,
+      "price": 15000,
+      "category": "e-waste",
+      "status": "available",
+      "image": "local:generic",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "userId": "u1",
+      "userName": "Chidi Okeke",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-05T09:00:00Z"
+    },
+    {
+      "id": "l6",
+      "title": "Used Car Batteries (3 units)",
+      "description": "Three dead car batteries, lead-acid type in various sizes: 45Ah, 60Ah, and 75Ah. All completely discharged.",
+      "instruction": "Very heavy — ensure proper lifting equipment. Acid residue may be present, handle carefully.",
+      "weight": 35,
+      "price": 12000,
+      "category": "batteries",
+      "status": "completed",
+      "image": "local:generic",
+      "location": {
+        "lat": 6.6018,
+        "lng": 3.3515,
+        "address": "Agege, Lagos"
+      },
+      "userId": "u2",
+      "userName": "Amaka Nwosu",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "recyclers": ["r2"],
+      "counterOffer": 11000,
+      "negotiationHistory": [
+        {
+          "id": "n4",
+          "offer": 12000,
+          "message": "Selling 3 car batteries in various sizes",
+          "from": "user",
+          "timestamp": "2024-11-28T10:00:00Z"
+        },
+        {
+          "id": "n5",
+          "offer": 11000,
+          "message": "We can offer ₦11,000. Pickup available Friday.",
+          "from": "recycler",
+          "timestamp": "2024-11-28T14:00:00Z"
+        },
+        {
+          "id": "n6",
+          "offer": 11000,
+          "message": "Deal! See you Friday.",
+          "from": "user",
+          "timestamp": "2024-11-28T15:30:00Z"
+        }
+      ],
+      "createdAt": "2024-11-28T09:00:00Z"
+    },
+    {
+      "id": "l7",
+      "title": "Aluminum Cans & Copper Wire Scrap",
+      "description": "Large bag of crushed aluminum cans (approx 300 cans) plus some copper wire scraps from electrical work.",
+      "instruction": "Cans are crushed for volume efficiency. Wire scraps are clean.",
+      "weight": 10,
+      "price": 9000,
+      "category": "metal",
+      "status": "available",
+      "image": "local:metal",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "userId": "u1",
+      "userName": "Chidi Okeke",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-06T08:00:00Z"
+    },
+    {
+      "id": "l8",
+      "title": "Cardboard Moving Boxes",
+      "description": "25 cardboard moving boxes and packaging materials from a recent move. Clean, dry and flat-packed.",
+      "instruction": "All boxes are flat-packed for easy transport. Mix of sizes available.",
+      "weight": 8,
+      "price": 4000,
+      "category": "paper",
+      "status": "available",
+      "image": "local:paper",
+      "location": {
+        "lat": 6.4698,
+        "lng": 3.5852,
+        "address": "Lekki, Lagos"
+      },
+      "userId": "u2",
+      "userName": "Amaka Nwosu",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-07T10:00:00Z"
+    },
+    {
+      "id": "l9",
+      "title": "HDPE Plastic Containers",
+      "description": "Collection of HDPE (Type 2) plastic containers from household cleaning products. Thoroughly cleaned.",
+      "instruction": "Containers are cleaned and labels removed. Sorted by size.",
+      "weight": 7,
+      "price": 5500,
+      "category": "plastic",
+      "status": "counter",
+      "image": "local:plastic",
+      "location": {
+        "lat": 6.5244,
+        "lng": 3.3792,
+        "address": "Ikeja, Lagos"
+      },
+      "userId": "u1",
+      "userName": "Chidi Okeke",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4",
+      "recyclers": ["r1"],
+      "counterOffer": 4800,
+      "negotiationHistory": [
+        {
+          "id": "n7",
+          "offer": 5500,
+          "message": "Selling 7kg of clean HDPE plastic",
+          "from": "user",
+          "timestamp": "2024-12-08T09:00:00Z"
+        },
+        {
+          "id": "n8",
+          "offer": 4800,
+          "message": "Counter offer: ₦4,800 — we'll factor in transport costs",
+          "from": "recycler",
+          "timestamp": "2024-12-08T11:30:00Z"
+        }
+      ],
+      "createdAt": "2024-12-08T09:00:00Z"
+    },
+    {
+      "id": "l10",
+      "title": "Office Chair & Desk (Scrap)",
+      "description": "Old office furniture no longer in use. Swivel chair with broken wheel mechanism and a wooden desk.",
+      "instruction": "Large and heavy items. Vehicle with loading capacity required.",
+      "weight": 45,
+      "price": 18000,
+      "category": "furniture",
+      "status": "available",
+      "image": "local:generic",
+      "location": {
+        "lat": 6.4281,
+        "lng": 3.4219,
+        "address": "Victoria Island, Lagos"
+      },
+      "userId": "u2",
+      "userName": "Amaka Nwosu",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A",
+      "recyclers": [],
+      "counterOffer": null,
+      "negotiationHistory": [],
+      "createdAt": "2024-12-09T10:00:00Z"
+    }
+  ],
+  "leaderboard": [
+    { "id": "lb1", "userId": "u1", "userName": "Chidi Okeke", "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Chidi&backgroundColor=5341C4", "totalWeight": 85, "credits": 12500, "rank": 1 },
+    { "id": "lb2", "userId": "u2", "userName": "Amaka Nwosu", "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Amaka&backgroundColor=12B76A", "totalWeight": 42, "credits": 8750, "rank": 2 },
+    { "id": "lb3", "userId": "u3", "userName": "Emeka Adeyemi", "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Emeka&backgroundColor=F63D68", "totalWeight": 38, "credits": 7200, "rank": 3 },
+    { "id": "lb4", "userId": "u4", "userName": "Ngozi Bello", "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Ngozi&backgroundColor=EAAA08", "totalWeight": 29, "credits": 5400, "rank": 4 },
+    { "id": "lb5", "userId": "u5", "userName": "Taiwo Adesanya", "avatar": "https://api.dicebear.com/7.x/avataaars/png?seed=Taiwo&backgroundColor=7CD4FD", "totalWeight": 21, "credits": 3800, "rank": 5 }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "WMG",
+    "slug": "wmg-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "wmg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5341C4"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.wmg.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow WMG to use your location to find nearby recyclers.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow WMG to use your location to find nearby recyclers."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#5341C4"
+      },
+      "package": "com.wmg.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow WMG to use your location to find nearby recyclers."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow WMG to access your photos to upload waste images.",
+          "cameraPermission": "Allow WMG to use your camera to take waste photos."
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3001"
+    }
+  }
+}
